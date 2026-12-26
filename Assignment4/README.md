@@ -26,5 +26,8 @@ This assignment focuses on implementing Python concepts through practical coding
 2. Open the Python file or Jupyter Notebook.
 3. Execute the code to view the output.
 
+
+## Github Link: https://github.com/ritika1313/Generative-AI
+
 ## Author
 Ritika
