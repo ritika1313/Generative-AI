@@ -1,0 +1,3 @@
+Jacket|500
+Pant|900
+Cargo|1000

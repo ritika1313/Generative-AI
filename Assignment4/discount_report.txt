@@ -1,0 +1,6 @@
+Product | Original Price | Discounted Price
+Mouse | 500 | 200.00
+Keyboard | 800 | 320.00
+Monitor | 7000 | 2800.00
+Pendrive | 400 | 160.00
+Camera | 5000 | 2000.00
